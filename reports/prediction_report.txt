@@ -1,0 +1,78 @@
+============================================================
+JOURNEY TIME PREDICTION REPORT
+============================================================
+
+MODEL INFORMATION
+----------------------------------------
+Algorithm: Linear Regression
+Features: Distance (km), Number of Stops
+Target: Journey Duration (minutes)
+
+PERFORMANCE METRICS
+----------------------------------------
+MAE: 152.21 min (2.54 hrs)
+RMSE: 237.38 min (3.96 hrs)
+R2 Score: 0.4508
+
+MODEL COEFFICIENTS
+----------------------------------------
+Distance Coefficient: 0.2746
+Stops Coefficient: 6.6141
+Intercept: 68.5467
+Formula: Duration = 0.2746 * Distance + 6.6141 * Stops + 68.5467
+
+SAMPLE PREDICTIONS
+----------------------------------------
+Train 15613: KAMAKHYA JN -> MURKEONG SEL
+  Distance: 491 km, Stops: 25
+  Actual: 11.50h, Predicted: 6.15h
+  Error: 5.35h, Accuracy: 53.4%
+
+Train 31862: LALGOLA -> KRISHNA NAGA
+  Distance: 127 km, Stops: 24
+  Actual: 3.00h, Predicted: 4.37h
+  Error: 1.37h, Accuracy: 54.4%
+
+Train 40333: CHENNAI BEAC -> TAMBARAM
+  Distance: 29 km, Stops: 18
+  Actual: 0.92h, Predicted: 3.26h
+  Error: 2.34h, Accuracy: -155.6%
+
+Train 52239: TIKUNIA -> MAILANI JN.
+  Distance: 78 km, Stops: 6
+  Actual: 3.17h, Predicted: 2.16h
+  Error: 1.01h, Accuracy: 68.2%
+
+Train 38421: HOWRAH JN. -> PANSKURA
+  Distance: 71 km, Stops: 24
+  Actual: 1.88h, Predicted: 4.11h
+  Error: 2.23h, Accuracy: -18.4%
+
+Train 37392: ARAMBAG -> TARAKESHWAR
+  Distance: 24 km, Stops: 3
+  Actual: 0.63h, Predicted: 1.58h
+  Error: 0.95h, Accuracy: -49.9%
+
+Train 14625: DELHI-SARAI -> FIROZPUR CAN
+  Distance: 382 km, Stops: 18
+  Actual: 7.50h, Predicted: 4.88h
+  Error: 2.62h, Accuracy: 65.0%
+
+Train 98173: MUMBAI VADAL -> PANVEL
+  Distance: 39 km, Stops: 2
+  Actual: 0.98h, Predicted: 1.54h
+  Error: 0.56h, Accuracy: 43.2%
+
+Train 11044: MADURAI JN -> LOKMANYA TIL
+  Distance: 1700 km, Stops: 26
+  Actual: 11.75h, Predicted: 11.79h
+  Error: 0.04h, Accuracy: 99.7%
+
+Train 12263: PUNE JN. -> HAZRAT NIZAM
+  Distance: 1498 km, Stops: 7
+  Actual: 19.75h, Predicted: 8.77h
+  Error: 10.98h, Accuracy: 44.4%
+
+============================================================
+END OF REPORT
+============================================================
